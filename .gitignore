@@ -1,6 +1,13 @@
 *.pth
 *.pt
 __pycache__/
+.ipynb_checkpoints/
+
+# Ignore all images by default
 *.png
 *.jpg
-.ipynb_checkpoints/
+*.jpeg
+
+# BUT allow everything in the assets folder
+!assets/
+!assets/*
